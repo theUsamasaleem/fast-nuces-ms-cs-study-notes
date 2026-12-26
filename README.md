@@ -14,7 +14,7 @@ If you are taking these courses at FAST, or learning these topics anywhere else,
 | 2 | [Natural Language Processing](Semester_2/Natural_Language_Processing) | Lectures, illustrated final-exam notes, assignment and homework handouts, in-class activities |
 | 3 | [Agentic AI](Semester_3/Agentic_AI) | Lecture notes, labs, notes, worked solutions, practice papers |
 | 3 | [Cloud Computing](Semester_3/Cloud_Computing) | AWS lectures, notes, cheat sheets, practice papers |
-| 3 | [Software Product Management](Semester_3/Software_Product_Management) | Weekly lectures, notes, sample midterm |
+| 3 | [Software Product Management](Semester_3/Software_Product_Management) | Weekly lectures, notes (including an all-in-one final summary and a one-page review), sample midterm, case-study sample paper with model answers |
 
 ```
 Semester_1/   Advanced_Analysis_of_Algorithms/, Theory_of_Computation/
