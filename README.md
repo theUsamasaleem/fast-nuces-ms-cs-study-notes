@@ -1,37 +1,38 @@
 # MS Computer Science Study Notes — FAST-NUCES Karachi
 
-Free study material from the **Master of Science in Computer Science (MS CS)** program at **FAST National University of Computer and Emerging Sciences (FAST-NUCES), Karachi Campus**. It covers three courses: **Agentic AI**, **Cloud Computing (AWS)** and **Software Product Management**. You'll find lecture notes and slides, lab manuals, concise notes, cheat sheets, worked solutions and practice papers with model answers.
+Free study material from the **Master of Science in Computer Science (MS CS)** program at **FAST National University of Computer and Emerging Sciences (FAST-NUCES), Karachi Campus**. It covers seven courses across three semesters: **Advanced Analysis of Algorithms**, **Theory of Computation**, **Advanced Operating Systems**, **Natural Language Processing**, **Agentic AI**, **Cloud Computing (AWS)** and **Software Product Management**. You'll find lecture notes and slides, lab manuals, concise notes, cheat sheets, worked solutions and practice problems with model answers.
 
 If you are taking these courses at FAST, or learning these topics anywhere else, this should save you time.
 
 ## Contents
 
-```
-Agentic_AI/
-├── lectures/   Intro & agent taxonomies, efficient architectures, BPE, decoder-only transformers,
-│               pre-training, reasoning models I & II, memory in agents, contrastive learning,
-│               LoRA addendum, KV cache, RAG, tool calling & MCP, MCP & agent security,
-│               agent harnesses I & II, vision-language models
-├── labs/       RAG, building agent harnesses, MCP/Skills/A2A, VLMs, agent memory & reasoning (notebook)
-├── notes/      Background (neurons, CNN, sequence models), foundations, theory notes,
-│               midterm notes & cheat sheet, worked solutions (self-attention/KV cache, LoRA, MoE),
-│               final notes, Q&A notes, cheat sheet, 40-minute review, VLM one-pager, video list
-└── practice/   Final practice papers 1–4, two sample final exams with answers
+| Semester | Course | What's inside |
+|---|---|---|
+| 1 | [Advanced Analysis of Algorithms](Semester_1/Advanced_Analysis_of_Algorithms) | Lectures (asymptotics, recurrences, sorting, binary search, dynamic programming, graphs, NP-completeness, geometric algorithms, string matching), course outline, assignment handouts, project guidelines |
+| 1 | [Theory of Computation](Semester_1/Theory_of_Computation) | Weekly tasks, practice questions, class activity, assignment handouts |
+| 2 | [Advanced Operating Systems](Semester_2/Advanced_Operating_Systems) | Full slide set (processes, scheduling, threads, memory, virtual memory, synchronization, deadlock, storage and security), illustrated final-exam notes, practice problems and numericals, project ideas |
+| 2 | [Natural Language Processing](Semester_2/Natural_Language_Processing) | Lectures, illustrated final-exam notes, assignment and homework handouts, in-class activities |
+| 3 | [Agentic AI](Semester_3/Agentic_AI) | Lecture notes, labs, notes, worked solutions, practice papers |
+| 3 | [Cloud Computing](Semester_3/Cloud_Computing) | AWS lectures, notes, cheat sheets, practice papers |
+| 3 | [Software Product Management](Semester_3/Software_Product_Management) | Weekly lectures, notes, sample midterm |
 
-Cloud_Computing/
-├── lectures/   AWS intro & EC2, EC2 in depth, VPC, Elastic Load Balancer
-├── notes/      Midterm notes, cheat sheet, quick exam pack, one-file prep, last look,
-│               book notes (Comer, "The Cloud Computing Book"), final exam notes,
-│               final visual summary, AWS reference architecture
-└── practice/   Practice paper with answers, sample paper with visual answers
-
-Software_Product_Management/
-├── lectures/   Weeks 1–5 and 10–16
-├── notes/      Midterm notes & cheat sheet, final exam notes, final visual notes, key points
-└── practice/   Scenario-based sample midterm
 ```
+Semester_1/   Advanced_Analysis_of_Algorithms/, Theory_of_Computation/
+Semester_2/   Advanced_Operating_Systems/, Natural_Language_Processing/
+Semester_3/   Agentic_AI/, Cloud_Computing/, Software_Product_Management/
+```
+
+Most course folders follow the same pattern: `lectures/`, `notes/`, `practice/`, `assignments/` (handouts only, not solutions) and `labs/` or `project/` where relevant.
 
 ## Topics covered
+
+**Algorithms:** asymptotic notation, recurrences and the master theorem, sorting (merge, quick, counting, radix, bucket), maximum subarray, dynamic programming (knapsack, matrix-chain, LCS), graphs (BFS/DFS, topological sort, MST, shortest paths), NP-completeness and approximation, convex hull, closest pair, string matching.
+
+**Theory of Computation:** regular languages, DFAs/NFAs and minimization, Kleene's theorem, Mealy and Moore machines, context-free grammars.
+
+**Operating Systems:** OS structure, processes and threads, CPU scheduling, synchronization, deadlock, paging and virtual memory, storage, protection and security, shell scripting.
+
+**NLP:** text classification, word embeddings and similarity, RNNs and LSTMs, attention and transformers, sequence-to-sequence models, sentiment analysis.
 
 **Agentic AI:** what agents are and how they are classified, transformers and attention, tokenization (BPE), pre-training and post-training, LoRA/PEFT, mixture of experts, reasoning models and test-time compute, agent memory, contrastive learning (InfoNCE, CLIP), KV cache, retrieval-augmented generation, tool calling and the Model Context Protocol, agent security (prompt injection, tool poisoning), agent harnesses, and vision-language models.
 
